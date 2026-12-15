@@ -1,7 +1,7 @@
 {
  "_help": "Settings for your job radar. Edit on GitHub (pencil icon), commit, then Actions -> Job radar -> Run workflow to test. Each entry in 'sources' is one feed; set \"enabled\": false to pause it. Your Adzuna keys never go in this file: they live in the repo's Secrets.",
  "batch_year": 2026,
- "prefer_cities": ["noida", "greater noida", "delhi", "new delhi", "gurugram", "gurgaon", "ncr"],
+ "prefer_cities": ["noida", "greater noida", "delhi", "new delhi", "gurugram", "gurgaon", "delhi ncr", "delhi-ncr"],
  "prefer_cities_bonus": 15,
  "prefer_remote_bonus": 8,
  "include_abroad": false,
