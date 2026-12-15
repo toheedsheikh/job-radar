@@ -1,6 +1,9 @@
 {
  "_help": "Settings for your job radar. Edit on GitHub (pencil icon), commit, then Actions -> Job radar -> Run workflow to test. Each entry in 'sources' is one feed; set \"enabled\": false to pause it. Your Adzuna keys never go in this file: they live in the repo's Secrets.",
- "batch_year": 2028,
+ "batch_year": 2026,
+ "prefer_cities": ["noida", "greater noida", "delhi", "new delhi", "gurugram", "gurgaon", "ncr"],
+ "prefer_cities_bonus": 15,
+ "prefer_remote_bonus": 8,
  "include_abroad": false,
  "include_hardware": false,
  "drop_unpaid": true,
@@ -47,7 +50,13 @@
     "key": "ml",
     "label": "ML / AI",
     "weight": 3,
-    "keywords": ["machine learning", "ml", "ai", "a.i.", "artificial intelligence", "deep learning", "nlp", "natural language", "computer vision", "llm*", "genai", "gen ai", "generative", "data scien*", "mlops", "applied scien*", "research scien*", "research engineer", "research intern", "ai research", "reinforcement learning", "neural", "agentic", "ai agent*", "speech", "recommend*", "foundation model*", "model training"]
+    "keywords": ["machine learning", "ml", "ai", "a.i.", "artificial intelligence", "deep learning", "nlp", "natural language", "computer vision", "llm*", "genai", "gen ai", "generative", "data scien*", "mlops", "applied scien*", "research scien*", "research engineer", "research intern", "ai research", "reinforcement learning", "neural", "agentic", "ai agent*", "speech", "recommend*", "foundation model*", "model training", "prompt engineer*", "langchain", "langgraph", "rag", "ai automation", "ai engineer*", "ai developer*", "llm engineer*"]
+   },
+   {
+    "key": "automation",
+    "label": "Automation",
+    "weight": 2,
+    "keywords": ["automation engineer*", "automation developer*", "workflow automation", "process automation", "intelligent automation", "rpa", "n8n", "hyperautomation"]
    },
    {
     "key": "data",
@@ -68,7 +77,7 @@
     "keywords": ["frontend", "front-end", "front end", "ui developer", "ui engineer", "web developer", "web", "mobile", "android", "ios", "flutter", "react", "devops", "sre", "site reliability", "cloud", "security", "cyber", "blockchain", "game", "unity", "embedded", "salesforce developer", "developer advocacy", "developer relations", "devrel", "advocate"]
    }
   ],
-  "avoid": ["qa", "quality assurance", "test engineer", "testing", "tester", "sdet", "technical support", "it support", "help desk", "helpdesk", "desktop support", "support engineer", "sap", "salesforce", "servicenow", "network engineer", "network admin*", "system admin*", "sysadmin", "business analyst", "product manag*", "program manag*", "project manag*", "scrum", "technical writer", "documentation", "solutions consultant", "presales", "pre-sales", "sales engineer", "implementation", "customer", "admin*", "sourcing", "specialist", "lab assistant", "production", "seal*", "drainage", "hydrology", "mechanical", "mechancial", "electrical", "civil", "structural", "manufacturing", "quality engineer", "process engineer", "field engineer", "service engineer"],
+  "avoid": ["qa", "test automation", "automation test*", "quality assurance", "test engineer", "testing", "tester", "sdet", "technical support", "it support", "help desk", "helpdesk", "desktop support", "support engineer", "sap", "salesforce", "servicenow", "network engineer", "network admin*", "system admin*", "sysadmin", "business analyst", "product manag*", "program manag*", "project manag*", "scrum", "technical writer", "documentation", "solutions consultant", "presales", "pre-sales", "sales engineer", "implementation", "customer", "admin*", "sourcing", "specialist", "lab assistant", "production", "seal*", "drainage", "hydrology", "mechanical", "mechancial", "electrical", "civil", "structural", "manufacturing", "quality engineer", "process engineer", "field engineer", "service engineer"],
   "skills": [
    ["Python", "python"],
    ["C++", "c++", "cpp"],
@@ -90,7 +99,17 @@
    ["Deep learning", "deep learning", "neural network*", "cnn", "transformer"],
    ["Git", "git", "github"],
    ["Linux", "linux"],
-   ["Jupyter", "jupyter", "colab"]
+   ["Jupyter", "jupyter", "colab"],
+   ["FastAPI", "fastapi"],
+   ["Flask", "flask"],
+   ["Docker", "docker"],
+   ["AI agents", "agentic", "ai agent*", "langgraph", "crewai", "autogen", "mcp"],
+   ["Vector DBs", "vector database*", "vector db", "pinecone", "qdrant", "faiss", "chroma*", "pgvector"],
+   ["Neo4j / graphs", "neo4j", "knowledge graph*", "graphrag"],
+   ["YOLO", "yolo*"],
+   ["OCR", "ocr", "tesseract"],
+   ["n8n / automation", "n8n", "zapier", "make.com", "workflow automation"],
+   ["Prompt engineering", "prompt engineering", "prompt engineer*"]
   ]
  },
  "sources": [

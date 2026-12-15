@@ -558,6 +558,15 @@ def evaluate(job, cfg, stats):
         score += 4
     if stipend:
         score += 3
+    prefer = [c.strip().lower() for c in cfg.get("prefer_cities", []) if c and c.strip()]
+    if prefer:
+        loc_text = " | ".join(x for x in (job.get("locs") or []) if x).lower()
+        hit = next((c for c in prefer if re.search(r"\b" + re.escape(c) + r"\b", loc_text)), None)
+        if hit:
+            score += int(cfg.get("prefer_cities_bonus", 15))
+            why.append(f"In one of your cities: {hit.title()}")
+        elif where in ("remote-india", "remote-global"):
+            score += int(cfg.get("prefer_remote_bonus", 8))
     posted = parse_time(job.get("posted"))
     if posted:
         age = (now_utc() - posted).days
