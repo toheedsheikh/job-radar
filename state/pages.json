@@ -1,0 +1,283 @@
+{
+ "srfp": {
+  "hash": "d0dff550e281efb5f80ddec0782c3e524ad4137aa830fb386190a25b234b5b27",
+  "changedAt": "2026-12-22T08:52:50Z",
+  "lines": [
+   "Please note that the last date for uploading Letter of Recommendation (LoR) is closed."
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "surge": {
+  "hash": "2e16243c074192874e2691aa6ba49faba9be7c6f1e5ef7d559ae04f8e0539b59",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "iitm": {},
+ "epfl": {
+  "hash": "514f2a15f719991a89f3a2e477655f138c411cbaeea62b1fb83e4421de6826d8",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "eth": {
+  "hash": "a54b5e57c6a6e46826084b73e4794a117aed75a080ed24b9737a7183c4fbcf1f",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "charpak": {
+  "hash": "0337f87e8e060fde7f9a40d92de64577e5afc09d94661cb50c3cc192a16fe921",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-15T17:05:15Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "utrip": {
+  "hash": "16c1aed0dd7d1a6e6bdd3925e0e12e1ab9430fc49743854b21100bf246631fa1",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "utsip": {
+  "hash": "01bf02e39d6be2ded89994045025ae5b8045cbf8a16856bb2e3516b06014045a",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "oist": {
+  "hash": "56a83ed74b312c2046c556f93d4b3d1d4763dd526945fc43925de6d7be548048",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "ntugcf": {
+  "hash": "8fea5de7a78d2eda4c59b0ef7d80d7481e33e64354d3531c0f1048c8e68e6020",
+  "changedAt": "2026-12-16T13:28:04Z",
+  "lines": [
+   "School Safety & Health Directory"
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "sipga": {
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-25T08:59:35Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "teep": {
+  "hash": "93c6e6a959db6defe643f9751e603ca222816bdc1aedc2126488268e7de7481c",
+  "changedAt": "2026-12-18T08:14:31Z",
+  "lines": [
+   "TEEP 2026 Now Open – Over 700 New Projects Available in Taiwan"
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "cuhk": {},
+ "korea": {
+  "hash": "cbc15e8a1f381d162f42cbac71c516ecd3db09e0d49c814d34263110a3e00a8e",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "vinuni": {
+  "hash": "8dd579797795a78f4f174717ac33db8e4d06dfd234f0fd6e1febd6e8c2c9e225",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "viterbi": {
+  "hash": "f8b214205a9062bfd68f95ad175f45cb2b9e393eb0e61b343820515f7f1a136e",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "snbose": {
+  "hash": "ab97343384484338103323e89de2db8f5d5a6bf32729bff31e36dabb69d60b88",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "mitacs": {
+  "hash": "423cc63d0d47782dd85386a4131fdc8caf7b38b4918e21a0e866129ce721108e",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "anu": {
+  "hash": "8a19d88514f9b1ac1944e7ef89642286648ba7f32ba30a934fb4af588a6bb8dc",
+  "changedAt": "2026-12-16T13:28:04Z",
+  "lines": [
+   "News Ask an astronaut: Katherine Bennell-Pegg visits ANU"
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "lfx": {
+  "hash": "56d001f326cb7b1e144d96f65877a25eadc8a249ffda2fe44135c1373e28ec88",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "gsoc": {
+  "hash": "11438975d6769dd2b875acadd05e0f982c8487ded1a34ead11dfd53dbe0bbcf1",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "msri": {
+  "hash": "2b1aa59a412c0fcd9e59eb0273d3d3ea9e8755fee8e42a81ef491509875948ba",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "nats": {},
+ "w_mlh-fellowship": {
+  "hash": "0c0862ed7e45bb7b26fa8e1bcfb3b8bbbc7f8eaec5fc9f80f046ebcc4e837306",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_outreachy": {
+  "hash": "7df2262755f5764194252a8920850a2a78358e3a7f2839d449851f6dcfbc2147",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_lfx-mentorship": {
+  "hash": "ef331a89d7be06d840e9d4c405b2e189b0f9ab7a68c08e4354e6537b6cc9a7a0",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_summer-of-bitcoin": {
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_hyperledger-mentorship-program": {
+  "hash": "d607ea5701ece975d499853c9cd9ebc1b655cfd2db58405d31db5175e644e4fa",
+  "changedAt": "2026-12-26T08:39:13Z",
+  "lines": [
+   "{\"serverDuration\": 9, \"requestCorrelationId\": \"e65ccb726b6e416a819b273d9fd23f10\"}"
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_open-mainframe-project-mentorship-progra": {
+  "hash": "1a61fe19d6ff1ffc0d1f702b536dd8c5f97a24f7129828d06f621c65cb44e45a",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_oss-world-challenge": {},
+ "w_igalia-coding-experience-program": {
+  "hash": "53cbaabade635e9e564480093ace2b7713e0cdc010e2a6f72686a8c41ed6b9ce",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_fossee-summer-fellowship": {
+  "hash": "557ee48add5775a929ecb6fe6f18d395e9f8ef1b13db0352ddb25fbd73081901",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_jgec-winter-of-code": {
+  "hash": "ba977e8e181fd913347b6be9fe2926d5fed654e2aa64d086355aae74aab60894",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_njack-winter-of-code": {
+  "hash": "646ebd1316b216dfac101af15e185885ba1c8768b98cf7de4e65d334555b4c08",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_kharagpur-winter-of-code": {
+  "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_devscript-winter-of-code": {},
+ "w_delta-winter-of-code": {
+  "hash": "e36f752a8e6d83c00ab485191e51c0b7e230b3e3d4d0b182fbec9c1b6e5af5c1",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-25T08:59:35Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_iiit-kalyani-winter-of-code": {},
+ "w_sih-smart-india-hackathon": {},
+ "w_mit-battle-of-codes": {},
+ "w_iit-bombay-summer-internship": {},
+ "w_foss-overflow-iit-bhilai": {
+  "hash": "2a50cdde0aa3ea70433822856162afc0e2fc90d3fb4d117427305a043d54452d",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_microsoft-reinforcement-learning-open-so": {
+  "hash": "fa9d9989fb1f737712cf12cc0ace14e24c0d1b9579165bd7d204204516f8943f",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_free-software-foundation-internship": {
+  "hash": "a10dc9a176c4d0efcea186c69667c39ee83d2d29f03bb0688514fc00be4ab458",
+  "changedAt": "2026-12-24T08:51:11Z",
+  "lines": [
+   "Are you a verified human?",
+   "Join us in revisiting our favorite seasonal tale, the ShoeTool story"
+  ],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_python-software-foundation-fellowship-pr": {
+  "hash": "c4aca3307e140594b63c04ef1cc6e1f7d89d801d989d5ebf204511cd4affa06b",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ },
+ "w_the-processing-foundation-fellowships": {
+  "hash": "6f9a4040636f72753b2a51416340292d98b715e235b7a121d04932269b06f733",
+  "changedAt": null,
+  "lines": [],
+  "checked": "2026-12-26T08:39:13Z",
+  "first": "2026-12-15T17:05:15Z"
+ }
+}
